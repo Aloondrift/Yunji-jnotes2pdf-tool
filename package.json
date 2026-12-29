@@ -1,0 +1,35 @@
+{
+  "name": "jnotes2pdf",
+  "version": "2.0.0",
+  "description": "Convert JiDe/Jnotes (.Jnotes) notebooks to PDF without third-party dependencies.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/index.cjs",
+  "bin": {
+    "jnotes2pdf": "bin/jnotes2pdf.cjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "README.md",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "run.cmd"
+  ],
+  "scripts": {
+    "start": "node bin/jnotes2pdf.cjs",
+    "test": "node --test test/cli.test.cjs test/merge.test.cjs test/records.test.cjs test/render.test.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "jnotes",
+    "jnotes2pdf",
+    "jzip",
+    "pdf",
+    "converter",
+    "cloud-notes"
+  ]
+}

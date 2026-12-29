@@ -1,0 +1,15 @@
+node_modules/
+coverage/
+pdf/
+output/
+test-output/
+tmp/
+_report.csv
+*.log
+*.Jnotes
+*.Jzip
+*.pdf
+.env
+.env.*
+.DS_Store
+Thumbs.db

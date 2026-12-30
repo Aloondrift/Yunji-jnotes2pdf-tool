@@ -1,6 +1,6 @@
 node_modules/
 coverage/
-pdf/
+/pdf/
 output/
 test-output/
 tmp/
